@@ -76,9 +76,9 @@ export const projects = [
       "JWT",
     ],
     bullets: [
-      "Engineered dual-mode persistence supporting Neon PostgreSQL in production and zero-config Node SQLite locally with automated relational seeding.",
-      "Implemented JWT authentication, role-based access control (Admin & Seller), and seller lifecycle state transitions (Pending, Active, Suspended).",
-      "Built interactive KPI analytics (₹3.11L+ GMV tracking, order velocity, and 48h SLA bottleneck detection) with 14 automated backend integration tests.",
+      "Engineered Neon PostgreSQL and local SQLite persistence with automated relational seeding.",
+      "Implemented JWT auth, Admin/Seller access control, and seller lifecycle states.",
+      "Built ₹3.11L+ GMV analytics with 48-hour SLA alerts and 14 backend tests.",
     ],
     github: "https://github.com/adithyadiwanad-sudo/vendorpulse-marketplace",
     demo: "https://vendorpulse-marketplace.vercel.app/",
