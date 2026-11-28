@@ -47,6 +47,9 @@ function ProjectCard({ project, index }) {
           </div>
           <h3>{project.name}</h3>
           <p className="project-subtitle">{project.subtitle}</p>
+          {project.description && (
+            <p className="project-description">{project.description}</p>
+          )}
           <ul className="project-bullets">
             {project.bullets.map((b) => (
               <li key={b}>

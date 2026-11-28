@@ -891,6 +891,12 @@
   margin-top: 5px;
   font-size: 14px;
 }
+.project-description {
+  margin-top: 10px;
+  color: #475569;
+  font-size: 14px;
+  line-height: 1.7;
+}
 .utility-grid {
   display: grid;
   gap: 16px;
@@ -1058,6 +1064,11 @@ h4 {
 .project-subtitle,
 .project-bullets li {
   font-size: 17px;
+  color: #334155;
+  font-weight: 500;
+}
+.project-description {
+  font-size: 16px;
   color: #334155;
   font-weight: 500;
 }
