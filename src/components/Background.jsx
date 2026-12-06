@@ -30,7 +30,7 @@ export default function Background() {
             </h3>
             <p className="organization">Don Bosco Institute of Technology</p>
             <p className="font-mono text-sm">
-              CGPA <span className="code-green">7.66 / 10</span>
+              CGPA <span className="code-green">7.9 / 10</span>
             </p>
           </article>
         </div>
